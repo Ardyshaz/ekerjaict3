@@ -1,0 +1,8 @@
+
+{
+  "name": "ICT WorkTrack Pro",
+  "description": "A comprehensive ICT work tracking system with calendar integration, workflow management, and AI-assisted reporting for professional documentation and audit readiness.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
